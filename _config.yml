@@ -13,8 +13,8 @@ title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : Your Name
 description              : Your Name - Projects and CV 
-baseurl                  : "" # Set this to "portfolio-<your-github-username>" 
-url                      : # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+baseurl                  : "/portfolio-sp25-spring-2025-portfolio-portolios"
+url                      : "https://tampham321.github.io"
 
 # Theme and Style
 theme: jekyll-theme-minimal
