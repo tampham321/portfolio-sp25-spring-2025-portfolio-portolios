@@ -3,7 +3,7 @@ layout: project
 title: MAE 4272 Wind Turbine Design
 description: Turbine blades design for small wind tunnels.
 technologies: [Fusion360, Labview VI, MatLAB]
-image: /assets/images/spaceship-design.jpg
+image: /assets/images/Screenshot 2026-12-14 at 12.06.25 AM.png
 ---
 
 **Project Overview**
